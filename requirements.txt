@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+wordcloud
+nltk
+spacy
+streamlit
+joblib
+openpyxl
+langdetect
+seaborn
+jupyterlab
